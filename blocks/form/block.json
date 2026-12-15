@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "weaxen-forms/form",
+	"title": "Weaxen Form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Show one of your Weaxen Forms and style it from the sidebar.",
+	"keywords": [ "form", "contact", "subscribe", "weaxen" ],
+	"textdomain": "weaxen-forms",
+	"attributes": {
+		"formId": { "type": "number", "default": 0 },
+		"primary": { "type": "string", "default": "" },
+		"label": { "type": "string", "default": "" },
+		"inputBg": { "type": "string", "default": "" },
+		"inputText": { "type": "string", "default": "" },
+		"border": { "type": "string", "default": "" },
+		"btnText": { "type": "string", "default": "" },
+		"radius": { "type": "string", "default": "" },
+		"gap": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ], "spacing": { "margin": true, "padding": true }, "anchor": true },
+	"editorScript": "wxfo-block-editor"
+}

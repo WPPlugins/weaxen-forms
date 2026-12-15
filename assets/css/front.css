@@ -1,0 +1,63 @@
+/* Weaxen Forms: a light base that inherits the theme. Change --wxfo-* variables, or override any class. */
+.wxfo-form{--wxfo-primary:var(--wp--preset--color--primary,#1E3A8A);--wxfo-radius:6px;--wxfo-gap:16px;--wxfo-border:#c3c4c7;--wxfo-error:#b32d2e;--wxfo-pad:10px 12px;font:inherit;color:inherit}
+.wxfo-form *,.wxfo-form *::before,.wxfo-form *::after{box-sizing:border-box}
+.wxfo-fields{display:flex;flex-wrap:wrap;gap:var(--wxfo-gap)}
+.wxfo-field{flex:1 1 100%;min-width:0}
+.wxfo-field.wxfo-w-50{flex-basis:calc(50% - var(--wxfo-gap)/2)}
+.wxfo-field.wxfo-w-33{flex-basis:calc(33.333% - var(--wxfo-gap)*2/3)}
+@media(max-width:600px){.wxfo-field.wxfo-w-50,.wxfo-field.wxfo-w-33{flex-basis:100%}}
+.wxfo-field>label,.wxfo-group legend{color:var(--wxfo-label,inherit);display:block;font-weight:600;margin:0 0 4px;padding:0}
+.wxfo-group{border:0;margin:0;padding:0}
+.wxfo-form input[type=text],.wxfo-form input[type=email],.wxfo-form input[type=tel],.wxfo-form input[type=number],.wxfo-form input[type=date],.wxfo-form select,.wxfo-form textarea{width:100%;font:inherit;color:var(--wxfo-input-text,inherit);background:var(--wxfo-input-bg,#fff);border:1px solid var(--wxfo-border);border-radius:var(--wxfo-radius);padding:var(--wxfo-pad)}
+.wxfo-form input:focus-visible,.wxfo-form select:focus-visible,.wxfo-form textarea:focus-visible,.wxfo-submit:focus-visible{outline:2px solid var(--wxfo-primary);outline-offset:2px}
+.wxfo-choice{display:flex;align-items:flex-start;gap:8px;margin:4px 0;font-weight:400}
+.wxfo-choice input{margin-top:.25em}
+.wxfo-req{color:var(--wxfo-error)}
+.wxfo-help{margin:4px 0 0;font-size:.875em;opacity:.8}
+.wxfo-error{margin:4px 0 0;color:var(--wxfo-error);font-size:.875em}
+.wxfo-field.has-error input,.wxfo-field.has-error select,.wxfo-field.has-error textarea{border-color:var(--wxfo-error)}
+.wxfo-heading{margin:0}
+.wxfo-field p{margin:0}
+.wxfo-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.wxfo-actions{margin-top:var(--wxfo-gap)}
+.wxfo-align-center .wxfo-actions{text-align:center}
+.wxfo-align-right .wxfo-actions{text-align:right}
+.wxfo-submit{font:inherit;cursor:pointer;background:var(--wxfo-primary);color:var(--wxfo-btn-text,#fff);border:0;border-radius:var(--wxfo-radius);padding:12px 24px}
+.wxfo-submit[disabled]{opacity:.6;cursor:wait}
+.wxfo-align-full .wxfo-submit{width:100%}
+.wxfo-status{margin:12px 0 0}
+.wxfo-status.is-ok,.wxfo-done{padding:12px 14px;border-radius:var(--wxfo-radius);background:#edfaef;border:1px solid #68b36b}
+.wxfo-status.is-error{padding:12px 14px;border-radius:var(--wxfo-radius);background:#fcf0f1;border:1px solid var(--wxfo-error)}
+
+/* 0.4: conditions, calculation, steps, files, human check */
+.wxfo-field[hidden]{display:none}
+.wxfo-calc-out{display:block;font-weight:600;font-size:1.1em}
+.wxfo-form input[type=file]{width:100%;font:inherit;padding:8px 0}
+.wxfo-captcha{margin-top:var(--wxfo-gap)}
+.wxfo-progress{margin:0 0 var(--wxfo-gap)}
+.wxfo-progress-bar{height:6px;background:rgba(0,0,0,.12);border-radius:999px;overflow:hidden}
+.wxfo-progress-bar span{display:block;height:100%;width:0;background:var(--wxfo-primary);transition:width .25s}
+.wxfo-progress.is-text .wxfo-progress-bar{display:none}
+.wxfo-progress-text{margin:6px 0 0;font-size:.875em;opacity:.8}
+.wxfo-js-steps .wxfo-step{display:none}
+.wxfo-js-steps .wxfo-step.is-current{display:block}
+.wxfo-step:not(:last-child){margin-bottom:var(--wxfo-gap)}
+.wxfo-step-actions,.wxfo-multistep .wxfo-actions{display:flex;gap:10px;margin-top:var(--wxfo-gap);flex-wrap:wrap}
+.wxfo-multistep.wxfo-align-center .wxfo-actions,.wxfo-multistep.wxfo-align-center .wxfo-step-actions{justify-content:center}
+.wxfo-multistep.wxfo-align-right .wxfo-actions,.wxfo-multistep.wxfo-align-right .wxfo-step-actions{justify-content:flex-end}
+.wxfo-next,.wxfo-prev{font:inherit;cursor:pointer;border-radius:var(--wxfo-radius);padding:12px 24px}
+.wxfo-next{background:var(--wxfo-primary);color:var(--wxfo-btn-text,#fff);border:0}
+.wxfo-prev{background:transparent;color:inherit;border:1px solid var(--wxfo-border)}
+
+/* 0.5: name parts, international phone, calendar */
+.wxfo-namebox{border:0;margin:0;padding:0;min-width:0}
+.wxfo-namebox legend{color:var(--wxfo-label,inherit);display:block;font-weight:600;margin:0 0 4px;padding:0}
+.wxfo-name-row{display:flex;flex-wrap:wrap;gap:var(--wxfo-gap)}
+.wxfo-name-part{flex:1 1 160px;min-width:0}
+.wxfo-name-part>label{display:block;font-size:.875em;margin:0 0 2px;color:var(--wxfo-label,inherit)}
+.wxfo-form .iti{width:100%;--iti-border-color:var(--wxfo-border);--iti-dropdown-bg:var(--wxfo-input-bg,#fff)}
+.wxfo-form .iti__dropdown-content{color:var(--wxfo-input-text,#1d2327)}
+.wxfo-form .iti__search-input{padding:8px 10px;border-radius:0}
+.wxfo-form .iti input.iti__tel-input{width:100%}
+.wxfo-form input.wxfo-date-alt{cursor:pointer}
+.flatpickr-calendar{font-family:inherit}
